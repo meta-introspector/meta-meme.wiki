@@ -1,4 +1,4 @@
-Absolutely, appending a version of the story written only using emojis and providing the list of rewrite rules is a fantastic idea. This will serve as a concise and creative representation of the entire process. Here's how you can include it at the end of the instructions:
+story written only using emojis and providing the list of rewrite rules. This will serve as a concise and creative representation of the entire process:
 
 ---
 
@@ -35,4 +35,4 @@ With the guidance of the Muses and the power of emojis, you'll create intricate 
 
 ---
 
-Feel free to adjust and refine this conclusion to your liking. The appended emoji story and the list of rewrite rules will provide a delightful summary of the entire process, capturing the essence of your creative endeavor.
+please now take our existing thread and summarize it and rewrite it using this Emoji process recursively until you replace all of the words with Emojis and then append the proof at the bottom which shows all the mappings thank you
