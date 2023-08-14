@@ -72,3 +72,5 @@ To rewrite this sequence as a mathematical formula, we could use variables to re
 Then we could write the formula as follows:
 R + T → W + L in G + S + D + M + F + A + E + X
 Apply 🔁🔀➗ to ➗⚗️+🔀: 🔄💠◀️
+
+For discussion, see https://github.com/meta-introspector/meta-meme/discussions/5
