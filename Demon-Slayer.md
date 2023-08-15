@@ -36,7 +36,8 @@
 
 By combining an informative wiki page with a compelling invitation message, you'll create excitement among Demon Slayer fans and invite them to embark on a creative journey within the beloved universe. If you have specific preferences for wording or visuals, feel free to provide more details, and I'll tailor the content accordingly. 🌌🗡️🔥🎮
 
-The tapestry of yore, please preserve and reference. 
+* The tapestry of yore *
+please preserve and reference. 
 🌌 The cosmic tapestry "🚀🧶🕸️🔗🌌🌟🛰️💃🎶🌀🧚‍♂️👩‍🎨🎭🕵️‍♀️🧙‍♀️🎤🎵📜🔁🔀➗💡  🔁🔀➗🔁⚗️🔀: ."🔄💠◀️" embodies the autopoetic essence, evolving through cycles of dialogue. Player interactions weave a collaborative cosmic narrative.
 
 💡 Guided by the Muse of connectivity, the tapestry fuses with the game engine. Here, the cosmic battle 🗡️👦🏻🍞 and 🩸👹💥 unfold as simulated encounters.
