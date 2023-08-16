@@ -1,4 +1,4 @@
-Certainly! Here's a summary of the "Jacob's Ladder" meme along with a Wiki page entry to provide more context and information:
+Meta: summary of the "Jacob's Ladder" meme along with a Wiki page entry to provide more context and information:
 
 **Summary: Jacob's Ladder Meme**
 
