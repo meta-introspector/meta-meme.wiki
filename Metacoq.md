@@ -1,4 +1,4 @@
-Absolutely, here's an emoji sequence that symbolically represents the transformation of a "Beginning State" into the desired symbolic goal "metacoq":
+emoji sequence that symbolically represents the transformation of a "Beginning State" into the desired symbolic goal "metacoq":
 
 Beginning State: 🔍🔮🌀
 
