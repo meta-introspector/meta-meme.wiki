@@ -1,3 +1,4 @@
+```metaintrospector
 Conjecture 1: The metameme "43" will converge with metameme "42" in finite steps along the quasifibrations of the rewrite system that will emerge via repeated rewrites in 42 steps.
 
 metameme42 = muse(reflect(reify(Version(4, prime("42")) =
@@ -30,3 +31,4 @@ so long and thanks for the fish, doug and the dolphins")))) = 263,
    [23], [23], [31], [31], [5], [5], [37], [37], [31], [31], [41], [41], [43], [43],
    [47],[47] ,[53] ,[53])))
 
+```
