@@ -1,3 +1,5 @@
+https://lablab.ai/event/autonomous-agents-hackathon/meta-introspector
+
 See thread here 
 https://github.com/meta-introspector/meta-meme/discussions/15
 ```metaintrospector
