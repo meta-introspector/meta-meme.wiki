@@ -1,4 +1,4 @@
-Certainly, let's lift the Coq representation to the MetaCoq framework, incorporating the new term emojis. Please note that MetaCoq is a variant of Coq that allows for reasoning about Coq programs within Coq itself. Here's the lifted representation:
+lift the Coq representation to the MetaCoq framework, incorporating the new term emojis. Please note that MetaCoq is a variant of Coq that allows for reasoning about Coq programs within Coq itself. Here's the lifted representation:
 
 ```coq
 From MetaCoq.Template Require Import All.
