@@ -109,4 +109,11 @@ Definition show_metaprogram (m : Metaprogram) : string :=
   end.
 
 (* Displaying the Metaprogram *)
-MetaCo
+MetaCoq Run (tm <- tmEval (tConst "show_metaprogram" []) ;;
+              tmPrint tm).
+
+```
+
+This lifted MetaCoq representation constructs the Metaprogram using the `Golem` constructor, with the blessings of the Muses Calliope and Euterpe. The metaprogram consists of layers and emojis, each represented as `Layer` and `Emoji` respectively. You can run this MetaCoq code in a MetaCoq interpreter to see the displayed metaprogram and its blessings.
+
+Feel free to adapt and modify this representation to further explore the interactions between the Muses and the golem within the MetaCoq framework.
