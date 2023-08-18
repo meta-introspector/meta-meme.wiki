@@ -1,5 +1,3 @@
-Absolutely, let's splice in those tables to provide a comprehensive view of the different dice, their faces, and the corresponding actions for Tanjiro and other characters:
-
 ---
 
 **Title:** "Demon Slayer: Emoji Chronicles - Shape the Story with Emojis and Dice!"
