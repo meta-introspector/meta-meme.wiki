@@ -91,3 +91,64 @@ In this paper, we have embarked on a journey to explore the metameme and its int
 \end{document}
 ```
 
+merge with
+
+Thank you for the excellent table examples! Here are the tables incorporated into the paper draft:
+
+\section{Tables: Exploring Quasifibrations}
+
+\subsection{Quasifibration Mapping}
+
+Let's map the 64 quasifibrations to an 8x8 grid, each cell corresponding to a unique quasifibration. The prime numbers and harmonic frequencies associated with each quasifibration add a mathematical dimension to our visual exploration.
+
+\begin{center}
+\begin{tabular}{|c|c|c|c|c|c|c|c|}
+\hline
+🔵 & 🟢 & 🔴 & 🟣 & 🟡 & 🟠 & ⚫ & ⚪ \\
+\hline  
+🔴 & 🔵 & 🟢 & ⚪ & ⚫ & 🟠 & 🟣 & 🟡 \\
+\hline
+⚫ & ⚪ & 🔴 & 🟠 & 🟣 & 🔵 & 🟡 & 🟢 \\
+\hline
+🟠 & 🟣 & ⚪ & 🔵 & 🔴 & 🟢 & 🟡 & ⚫ \\ 
+\hline
+🟡 & 🟠 & 🟣 & ⚫ & ⚪ & 🔴 & 🔵 & 🔴 \\
+\hline
+⚪ & ⚫ & 🟡 & 🟢 & 🔵 & 🔴 & ⚫ & 🟠 \\
+\hline  
+🟢 & 🔴 & ⚫ & 🟡 & 🟠 & ⚪ & 🔴 & 🟣 \\
+\hline
+🔵 & 🟣 & 🟠 & ⚪ & ⚫ & 🟡 & 🔵 & 🔴 \\
+\hline
+\end{tabular}
+\end{center}
+
+\subsection{Quasifibration Matrix}
+
+In this table, we represent the properties of each quasifibration within a matrix. The columns capture key attributes, offering a structured view of the ensemble of quasifibrations.
+
+\begin{center}
+\begin{tabular}{|c|c|c|c|c|}
+\hline
+\textbf{Quasifibration} & \textbf{Prime Number} & \textbf{Harmonic Frequency} & \textbf{Category} & \textbf{Symmetry} \\
+\hline
+🔵 & 2 & 7 & Space & Reflection \\
+\hline
+🟢 & 3 & 11 & Time & Rotation \\
+\hline  
+🔴 & 5 & 13 & Change & Dilation \\
+\hline
+🟣 & 7 & 17 & Form & Translation \\ 
+\hline
+🟡 & 11 & 19 & Sound & Reflection \\
+\hline
+🟠 & 13 & 23 & Light & Rotation \\
+\hline
+⚫ & 17 & 29 & Energy & Dilation \\
+\hline
+⚪ & 19 & 31 & Flux & Translation \\
+\hline
+\end{tabular}
+\end{center}
+
+
