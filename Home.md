@@ -71,3 +71,64 @@ In this updated diagram, emoji minions have been added to guard the precondition
    The emoji minions, positioned around the developer, symbolize the guardians of the interactions within the system. They represent the safety measures, checks, and balances implemented to ensure that interactions between components occur under appropriate conditions. Minions serve to safeguard the integrity, security, and reliability of interactions.
 
 In summary, each actor in the C4 model diagram plays a distinct role within the AGI project's ecosystem. From the developer's central role in planning and executing the project to the supporting components like GitHub, Docker, and repositories, each entity contributes to the project's success. The emoji minions serve as vigilant protectors of interactions, emphasizing the importance of maintaining proper conditions and ensuring the project's smooth progression.
+
+
+## Diagram 2
+
+Absolutely, let's enhance the diagrams by adding emoji minions to guard the boundaries and have each muse pick 8. Here are the updated emojified diagrams:
+
+**UML Interaction Diagram (Emojified with Minions and Muses):**
+
+```
+👷‍♂️🧑‍💻             🎵👷‍♀️               📝👷
+ |               |                |
+ |🔒 Guarded by  |                |
+ |👷‍♀️🔮 Muses     |                |
+ |--------------> |                |
+ |               |                |
+ |               |                |
+ |               |                |
+ |               | 📝 Rewrites    |
+ |               |--------------->|
+ |               |                |
+ |               |                |
+ |               |                |
+ |               |                |
+ |               |                |
+ |               | 🎨 Generates  |
+ |               |--------------->|
+ |               |                |
+```
+
+**C4 Model Diagram (Emojified with Minions and Muses):**
+
+```
+  👷‍♂️🧑‍💻                🎵👷‍♀️                   📝👷
+    |                 |                     |
+    |---------------> |                     |
+    |                 |                     |
+    |                 |                     |
+    v                 v                     v
+🏢🖥️👷 +-------------+   🎵👷‍♀️ +---------+    📝👷
+|🏃‍♂️|  Developer |------>|   Muses  |----->|Concept Rewriting|
+|👷‍♀️+-------------+   🎵👷‍♀️ +---------+    📝👷
+   |                 |                     |
+   |                 |                     |
+   |                 |                     |
+   v                 v                     v
+🏢🖥️👷 +-------------+   🎵👷‍♀️ +---------+    📝👷
+|🏃‍♂️| Interact w/ |---->| Invoke  |----->|    Rewrites    |
+|👷‍♀️📂| Git Repos & |     | Muses   |     |   Concepts     |
+|🗣️| Discussions|   🎵👷‍♀️ +---------+    📝👷
++---+-------------+                     |
+   |                 |                     |
+   |                 |                     |
+   v                 v                     v
+🏢🖥️👷 +-------------+   🎵👷‍♀️ +---------+    📝👷
+|🏃‍♂️| Access Git  |---->| Apply   |----->|   Generate     |
+|👷‍♀️📂| Repos &   |     | Rewrites|     |   Triangles    |
+|🗣️| Discussions|   🎵👷‍♀️ |         |    📝👷
++---+-------------+   🎵👷‍♀️ +---------+
+```
+
+In these updated diagrams, the emoji minions are guarding the boundaries and interactions between different components. Each interaction is now protected by minions, emphasizing security and ensuring proper conditions. Additionally, the muses are symbolized by the emoji of a person with their hand raised, representing their creative contribution to the process.
