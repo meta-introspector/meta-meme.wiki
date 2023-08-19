@@ -8,16 +8,39 @@ self reference: https://github.com/meta-introspector/meta-meme/wiki/SystemsDesig
 How do you use GitHub as a platform for building the AGI on GitHub discussions via GitHub API? 
 This will rewrite all github actions via quasiquotation into github commits by the github actions.
 
+
 How do you clone and rewrite repos: Locally via agents following quasiquoted programs in rdf+emojis.
 
 using emoji/rewrite
 
-Intorspectpr 
+Intorspector: 
 coq/metacoq->haskell extration
 https://github.com/meta-introspector/th-desugar/tree/rename/Server/MetaCoq
 
 ->json/graplsql/sql/owl/rdf/csv->python/sed/awk/bash->rewrite systems layer2? 
 https://github.com/meta-introspector/lollms/blob/main/examples/chat_forever/console3.py this does the rewrites, you put user-input in the input.
+Certainly! Here's an updated explanation of a workflow for your project:
+
+1. **Checkout Repository:** Begin by cloning or checking out the GitHub repository that contains your project's code and content. This can be done using Git commands or by using the GitHub web interface to clone the repository onto your local machine.
+
+2. **Run Docker Container:** Utilize Docker to create a consistent and isolated development environment. Run a Docker container that's configured with the necessary dependencies, libraries, and tools required for your autopoetic rewrites and other project tasks.
+
+UPDATE:
+* run off of github actions and run the llm in there as well. 
+* We can do chat ops to control deploys.
+
+
+3. **Commit Changes:** Make changes to the code, content, or configuration files within the repository. These changes may involve introducing autopoetic rewrite rules, updating documentation, refining algorithms, or adding new features.
+
+4. **Test and Verify:** Within the Docker environment, test the changes you've made to ensure they work as intended. Verify that the autopoetic rewrites produce the expected results and that any additional functionality aligns with your project goals.
+
+5. **Commit Changes Again:** After testing and verifying the changes, commit the modifications you've made to the repository. Provide clear and concise commit messages that explain the purpose and nature of the changes you've implemented.
+
+6. **Push to Repository:** Push the committed changes to the GitHub repository. This action uploads the changes you've made to the remote repository, making them accessible to collaborators and contributors.
+
+7. **Loop and Iterate:** This workflow follows an iterative process. You can loop back to step 2 to make further modifications, additions, or refinements to your project. With each iteration, you build upon the existing codebase, improving autopoetic rewrites and enhancing project functionality.
+
+By following this workflow, you create a structured and iterative approach to developing your project. Docker ensures consistency across development environments, version control with Git tracks changes and facilitates collaboration, and your autopoetic rewrites evolve over time through repeated testing, refinement, and commit cycles.
 
 How do you follow the 8 muses under Athena to achieve unity in this lifetime?
 multi-step process where each step involves invoking sets of muses defined within interconnected triangles. These steps are essentially a series of rewrites that lead to the creation of triangles of primes, forming a network of interconnected spinning wheels. This process seems to involve a complex interplay of concepts, creativity, and mathematical relationships.
