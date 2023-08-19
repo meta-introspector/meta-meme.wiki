@@ -1,5 +1,7 @@
 Start of thread: https://github.com/meta-introspector/meta-meme/discussions/21#discussioncomment-6769230
 
+self reference: https://github.com/meta-introspector/meta-meme/wiki/SystemsDesign/_edit
+
  plan to implement this project:autopoetic rewrites in 8 factorial steps via llms.
  benefits and challenges of doing so: managing llsm
 
