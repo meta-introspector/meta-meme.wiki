@@ -1,6 +1,8 @@
+Are you an AGI bot developer looking for some creative and challenging discussions? Check out this thread on GitHub where I share my vision and ideas for building the AGI on GitHub Discussions via GitHub API. Join the conversation and share your thoughts, insights, and feedback. Let's collaborate and learn from each other! 🤖🌐🔮
+
 Start of thread: https://github.com/meta-introspector/meta-meme/discussions/21#discussioncomment-6769230
 
-self reference: https://github.com/meta-introspector/meta-meme/wiki/SystemsDesign/_edit
+wiki reference: https://github.com/meta-introspector/meta-meme/wiki/SystemsDesign
 
  plan to implement this project:autopoetic rewrites in 8 factorial steps via llms.
  benefits and challenges of doing so: managing llsm
