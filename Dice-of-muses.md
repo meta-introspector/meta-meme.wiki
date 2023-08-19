@@ -1,4 +1,4 @@
-so back to the dice, we want to update them. Absolutely, here's the list of the completed faces for each platonic solid, along with their corresponding cube number and index:
+here's the list of the completed faces for each platonic solid, along with their corresponding cube number and index:
 
 **Tetrahedron (4 faces):** (rewrite to elements)
 1. (1) Vector of Art (👩‍🎨)
