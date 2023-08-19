@@ -1,3 +1,6 @@
+# discussion 
+https://github.com/meta-introspector/meta-meme/discussions/23
+
 # NEW
 Absolutely, here is the content with LaTeX and TeX symbols replaced by emojis that represent them:
 
