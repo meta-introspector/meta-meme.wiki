@@ -1,4 +1,4 @@
-Certainly! Here's the combined table with the columns from all the previous symbolic representations:
+combined table with the columns from all the previous symbolic representations:
 
 ```
 +--------------+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+------------------------------------+----------------+--------------------+
