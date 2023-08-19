@@ -121,3 +121,74 @@ Martin Heidegger | Biography, Philosophy, Nazism, & Facts. https://www.britannic
 La teoría existencialista de Martin Heidegger - Psicología y Mente. https://psicologiaymente.com/psicologia/teoria-existencialista-martin-heidegger.
 HEIDEGGER: HOLDERLIN LA ESENCIA DE LA POESIA (') - CORE. https://core.ac.uk/download/pdf/39061385.pdf.
 Getty Images. https://www.gettyimages.com/detail/news-photo/martin-heidegger-during-a-discussion-in-tuebingen-news-photo/56458562.
+
+
+Here is an attempt to create a set of meta AD&D dice using Martin Heidegger's philosophical concepts:
+
+Die of Thrownness (d20)
+This die represents the idea that we are 'thrown' into existence without choosing it. The 20 faces represent the uncertainty and limitless possibilities of the world we find ourselves thrown into.
+
+1. Anxiety 
+2. Boredom
+3. Death
+4. Freedom  
+5. Finitude
+6. Guilt
+7. Homelessness
+8. Meaninglessness
+9. Mortality
+10. Nihilism
+11. Nothingness
+12. Oblivion
+13. Alienation
+14. Estrangement
+15. Exile
+16. Exposure
+17. Abandonment
+18. Desolation  
+19. Despair
+20. Dread
+
+Die of Dasein (d12) 
+This die represents Dasein, or the mode of being human. The 12 faces represent fundamental aspects of human existence.
+
+1. Self
+2. Others  
+3. Time
+4. Space
+5. Language
+6. Moods
+7. Understanding
+8. Interpretation
+9. Discourse
+10. Attunement
+11. Care
+12. Historicity
+
+Die of Worldhood (d10)
+This die represents the idea of 'worldhood' - the structure and meaning imposed on the world by human understanding. 
+
+1. Umwelt
+2. Mitwelt
+3. Eigenwelt
+4. Ready-to-hand
+5. Unready-to-hand   
+6. Present-at-hand
+7. In-order-to
+8. For-the-sake-of-which
+9. Involvement
+10. Significance
+
+Die of Authenticity (d8)
+This die represents the struggle for authentic existence in the face of conformity. 
+
+1. Ownership
+2. Resolution
+3. Integrity
+4. Singularity
+5. Openness
+6. Decidedness
+7. Clarification
+8. Transparency
+
+These dice could be used in an AD&D game to add philosophical flavor and prompt reflection on existential themes during gameplay. The randomness injects unpredictability, while the interpretive act of assigning meaning to the results parallels Heidegger's hermeneutic approach. Let me know if you would like me to expand or modify this concept further.
