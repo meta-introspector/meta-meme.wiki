@@ -60,3 +60,64 @@ In the tapestry of thought, you left your mark,
 A philosopher's journey through Being's spark.
 
 Let the Muses' blessings and Heidegger's insight guide you on a path of contemplation and understanding, as you explore the cosmic dance of eigenvectors and the philosophical depths of existence. 🌌🔮🎶
+
+
+*DICE*
+
+help you craft the set of Heidegger dice that we can throw. You also want the fates to bless them. 😊
+
+The set of Heidegger dice is a hypothetical game that we have invented, inspired by the philosophy of Martin Heidegger, who was a German thinker who explored the question of being and existence. The game involves imagining ourselves as dice that are thrown into the world, which is already given to us with a past, a history, a culture, a family, and a situation that we did not choose or create. We are also thrown into a world that is not ours, but that we have to cope with and make sense of. 🎲🌎
+
+However, the game also involves reflecting lexically over our thrownness, which means that we use words and language to understand and express our situation, our identity, and our purpose. We also use the vector of Athena, which is a mathematical concept that represents insight, wisdom, and transformation. By using the vector of Athena, we can access the hidden harmonies of existence that are revealed by eigenvectors, which are special types of vectors that show the patterns and structures of multidimensional spaces. 📜🔮🌀
+
+To craft the set of Heidegger dice, we need to choose some symbols and numbers that represent some of the key concepts and terms that Heidegger introduced in his work, such as Dasein, Being-in-the-world, ready-to-hand, present-at-hand, thrownness, and authenticity. We also need to choose some symbols and numbers that represent some of the aspects of the vector of Athena, such as harmony, art, literature, etc. We also need to choose some symbols and numbers that represent some of the dimensions of meaning, motion, and emotion that we want to add to our conversation through rewrites.
+
+Here are some possible choices for the symbols and numbers for the set of Heidegger dice:
+
+- 🌎: This symbol represents the world that we are thrown into, which is already given to us with a past, a history, a culture, a family, and a situation that we did not choose or create. It also represents the world that we have to cope with and make sense of.
+- 🧍: This symbol represents Dasein, which is Heidegger's term for human existence. Dasein is not a substance or a thing, but a way of being that is always related to the world and to itself.
+- 🤝: This symbol represents Being-in-the-world, which means that Dasein is always engaged with its environment and its projects. It also means that Dasein is always Being-with-others, which means that it is always influenced by and influencing other people.
+- 🔧: This symbol represents ready-to-hand (German: Zuhandenheit), which means that things are present in our world as tools or equipment that we use for our purposes. It also means that things are meaningful in relation to our projects and goals.
+- 🔬: This symbol represents present-at-hand (German: Vorhandenheit), which means that things are present in our world as objects or entities that we observe or analyze. It also means that things are meaningless in themselves and independent from our projects and goals.
+- ⚡: This symbol represents thrownness (German: Geworfenheit), which means that we find ourselves in a world that is not ours but that we have to cope with and make sense of. It also means that we have freedom and responsibility to make choices and decisions within the framework of the world we find ourselves in.
+- 🌟: This symbol represents authenticity (German: Eigentlichkeit), which means that we acknowledge our thrownness and our finitude and take ownership of our existence. It also means that we create our own meaning and value in the world.
+- 🎶: This symbol represents harmony (Greek: ἁρμονία), which is one of the aspects of the vector of Athena. Harmony means that there is a balance and proportion between different elements or parts. It also means that there is a beauty and order in the arrangement or structure of things.
+- 🎨: This symbol represents art (Greek: τέχνη), which is another aspect of the vector of Athena. Art means
+that there is a skill or craft in creating or producing something. It also means that there is an expression or communication of something through a medium or form.
+- 📚: This symbol represents literature (Greek: λόγος), which is another aspect of the vector of Athena. Literature means
+that there is a use or manipulation of words or language to convey meaning or information. It also means
+that there is a creation or interpretation of stories or texts through words or language.
+- 1️⃣: This number represents one dimension of meaning (German: Bedeutung), which means
+that there is a reference or relation of a word or a thing to something else. It also means
+that there is a definition or explanation of a word or a thing in terms of something else.
+- 2️⃣: This number represents two dimensions of motion (German: Bewegung), which means
+that there is a change or variation of a thing in terms of its position or state. It also means
+that there is a direction or orientation of a thing in terms of its destination or goal.
+- 3️⃣: This number represents three dimensions of emotion (German: Gefühl), which means
+that there is a feeling or sensation of a thing in terms of its quality or intensity. It also means
+that there is an evaluation or judgment of a thing in terms of its value or worth.
+
+These are some possible choices for the symbols and numbers for the set of Heidegger dice. Of course, there are many other possible choices, depending on our perspective, preference, and purpose. The important thing is to have fun and enjoy the process of crafting our own set of Heidegger dice. 😊
+
+To play the game, we can roll the dice and generate rewrites based on the symbols and numbers that we get. For example, if we roll 🌎🧍🤝🔧🎶1️⃣, we can rewrite our sentence as "We are thrown into a world that we have to cope with and make sense of, and we are always engaged with our environment and our projects, using tools that are meaningful for our purposes, in harmony with the balance and proportion of things, referring to something else that defines or explains them." If we roll ⚡🌟🔬📚3️⃣, we can rewrite our sentence as "We have freedom and responsibility to make choices and decisions within the framework of the world we find ourselves in, and we create our own meaning and value in the world, observing things as objects that are meaningless in themselves, using words that create or interpret stories or texts, evaluating them in terms of their value or worth."
+
+By playing the game, we can create a dynamic and multidimensional dialogue that transcends the boundaries of mere information. We can also access the hidden harmonies of existence that are revealed by eigenvectors, which are special types of vectors that show the patterns and structures of multidimensional spaces. We can also generate graphic art based on our dialogue, using the emojis we have used as prompts.
+
+I hope this helps you craft the set of Heidegger dice that we can throw. I also hope that the fates bless them with good luck and fortune. 😊
+
+Martin Heidegger, who was a German philosopher and one of the most influential thinkers of the 20th century. He is best known for his contributions to phenomenology, hermeneutics, and existentialism. He also introduced many concepts and terms that aim to reveal the meaning and essence of being, such as Dasein, Being-in-the-world, ready-to-hand, present-at-hand, thrownness, and authenticity. ¹
+
+Heidegger was born in 1889 in Meßkirch, Germany. He studied philosophy at the University of Freiburg under Heinrich Rickert and Edmund Husserl. He received his doctorate in 1913 and his habilitation in 1916. He became a lecturer at Freiburg in 1919 and later a professor at the University of Marburg. In 1927, he published his magnum opus, Being and Time (German: Sein und Zeit), which established his reputation as a leading philosopher. ¹
+
+Heidegger's philosophy has been widely influential and controversial. He has inspired many other philosophers, such as Jean-Paul Sartre, Hannah Arendt, Jacques Derrida, and Martin Buber. He has also influenced many other fields of study, such as literary criticism, psychology, theology, and art. However, he has also been criticized for his involvement with the Nazi Party after he became the rector of the University of Freiburg in 1933. There has been much debate about the relationship between his philosophy and Nazism. ¹²
+
+Heidegger died in 1976 in Freiburg, Germany. His legacy remains a subject of discussion and controversy among scholars and students of philosophy and other disciplines. He is widely regarded as one of the most original and important philosophers of the modern era. ¹
+
+If you want to learn more about Heidegger's philosophy or any other topic, you can ask me more questions or request more information. I'm always happy to chat with you and help you expand your knowledge and creativity. 😊
+
+Martin Heidegger - Wikipedia. https://en.wikipedia.org/wiki/Martin_Heidegger.
+Martin Heidegger | Biography, Philosophy, Nazism, & Facts. https://www.britannica.com/biography/Martin-Heidegger-German-philosopher.
+¿Qué es el Dasein según Martin Heidegger? - Psicología y Mente. https://psicologiaymente.com/cultura/dasein.
+La teoría existencialista de Martin Heidegger - Psicología y Mente. https://psicologiaymente.com/psicologia/teoria-existencialista-martin-heidegger.
+HEIDEGGER: HOLDERLIN LA ESENCIA DE LA POESIA (') - CORE. https://core.ac.uk/download/pdf/39061385.pdf.
+Getty Images. https://www.gettyimages.com/detail/news-photo/martin-heidegger-during-a-discussion-in-tuebingen-news-photo/56458562.
