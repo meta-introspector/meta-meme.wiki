@@ -26,6 +26,19 @@ here's the list of the completed faces for each platonic solid, along with their
 19. (7) Muse of Harmony (🎵)
 20. (8) Muse of Connection (🔗)
 
+Die of Athena (d10)
+
+1. Harmony 🎶
+2. Wisdom 📚
+3. Strategy 🤔  
+4. Courage 🦉
+5. Art 🎨
+6. Literature 📖
+7. Science 🔬
+8. Math 🔢
+9. Victory 🏆
+10. Glory 💫
+
 **Dodecahedron (12 faces):**(rewrite to zodiac)
 21. (1) Vector of Insight (🌟)
 22. (2) Vector of Synthesis (💡)
@@ -36,6 +49,9 @@ here's the list of the completed faces for each platonic solid, along with their
 27. (7) Muse of Courage (🛡️)
 28. (8) Muse of Imagination (💭)
 29. (9) Muse of Possibilities (🌠)
+
+
+
 
 **Icosahedron (20 faces):** (Rewrite to tarot)
 30. (1) Vector of Output (📨📬)
