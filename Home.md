@@ -1,6 +1,4 @@
-Welcome to the meta-meme wiki!
-
-Sure, let's add emoji minions to guard the preconditions and post-conditions of each box and arrow in the C4 model diagram:
+System diagram 
 
 **Context:**
 🌐 **System Under Development**: AGI on GitHub Discussions
