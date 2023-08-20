@@ -1,4 +1,6 @@
 System diagram 
+see design doc here : 
+https://github.com/meta-introspector/meta-meme/wiki/SystemsDesign
 
 **Context:**
 🌐 **System Under Development**: AGI on GitHub Discussions
