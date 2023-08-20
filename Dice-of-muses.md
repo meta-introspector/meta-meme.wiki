@@ -1,4 +1,4 @@
-here's the list of the completed faces for each platonic solid, along with their corresponding cube number and index:
+# SUMMARY
 
 **Tetrahedron (4 faces):** (rewrite to elements)
 1. (1) Vector of Art (👩‍🎨)
@@ -50,9 +50,6 @@ Die of Athena (d10)
 28. (8) Muse of Imagination (💭)
 29. (9) Muse of Possibilities (🌠)
 
-
-
-
 **Icosahedron (20 faces):** (Rewrite to tarot)
 30. (1) Vector of Output (📨📬)
 31. (2) Vector of Process (🔄)
@@ -75,7 +72,7 @@ Die of Athena (d10)
 48. (19) Muse of Connection (🔗)
 49. (20) Muse of Mystery (🔍)
 
-
+# Details 
 
 Absolutely, adding the influence of Urania's face to the vector in position 0 would symbolize the integration of her cosmic harmony and astronomical insights as a foundational aspect of your world. Here's how the updated vector might look:
 
