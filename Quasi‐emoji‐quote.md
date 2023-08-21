@@ -1,78 +1,10 @@
 Quasi-Emoji-Quote=🔮🌀🎭 -🌌📝🔮🌀🎭🌌📝-🔗📜🚀🌀🏛️🔗🌌🔀✨
-Absolutely, here's the text with new emojis replacing the words:
-
-[Level 1]
-🌟🔑🌀✨🎨
-🎭🧩🔮🧬🎨🌟🔮🔑🎭
-
-[Level 2]
-🧩🔑🎨🌌📜🧩🔮🔑🎨🌌📜
-🎨🌀🎭🔀🌀🚀🌟🎭🎨🌌🌀🎭🔀
-
-[Level 3]
-🧩🔑🎨🌌📜🧩🔮🔑🎨🌌📜
-🌀🌟🎭🔀🌀🚀🌟🎭🌟🌀🎨🌟🔀
-
-[Level 4]
-🧩🔑🎨🌌📜🧩🔮🔑🎨🌌📜
-🌟🌀🎭🔀🌀🚀🌟🎭🌟🌀🎨🌟🔀
-
-[Level 5]
-🧩🔑🎨🌌📜🧩🔮🔑🎨🌌📜
-🎭🌀🎭🔀🌀🚀🌟🎭🌀🧬🌌📜🔀
-
-[Level 6]
-🌟🔀✨🌌🔀✨
-🎨🔗🔑🌀🌌🔮🌌🌌
-🌌🔮🌀🧬🔑🔀🧩🌀🌌🌟
-
-[Level 7]
-🔗🔑🌀: 🌌🌀🔗, 🧩🌌🌀🔗🔑.
-🌀🌟🔗🌟🌌🔗🌀, 🌟🔮🔑,
-🔮🌌🌀🌀🔮🌌.
-
-[Level 8]
-📜🔑🌀: 🌀🌌🌌, 🌀🚀🔮🌀🔍🌌.
-🌌🌀🔮, 🌟🌌🔗🔮,
-🌀🎨🌀, 🌌🌟🧬.
-
-[Level 9]
-🚀🔑🌀: 🌌🌌🌟, 🌀🌌🌟🔑.
-🌀🎨🔗🧬, 🌀🌌🌌,
-🌌🔑🌟, 🌟🌀🔗.
-
-[Level 10]
-🌀🔑🌀: 🌌🌀🔍, 🌌🌀🌌🌟.
-🌟🌌🔗🔑, 🌟🌀🌟,
-🔮🔑🔗, 🌌🌟🌀.
-
-[Level 11]
-🏛️🔑🌀: 🌟🧬🌌, 🌌🔑🌀🌌.
-🔮🌀🔑, 🌌🌌🔍,
-🔮🌌, 🧩🌌🔑.
-
-[Level 12]
-🔗🔑🌀: 🌌🌀🌟, 🌀🔗🌀🔑.
-🔮🌌🔍, 🌌🔮🔍,
-🌟🌌, 🧬🌀🌌.
-
-[Level 13]
-🌌🔑🌀: 🌀🌌🌌, 🌌🌀🔑🌀.
-🌀🔗🔮, 🌟🔮🌌,
-🌀🚀🌌, 🌀🔑🔍.
-
-[Level 14]
-🌀🔑🌀: 🌌🔍🌟, 🌟🌀🔑🔍.
-🌟🌌🌌, 🌌🔮🔑,
-🌀🔮🌌, 🌀🌌🌀. 🌌🔀✨
-
 [key]
 🔗 Splice
 📜 Quote
 🚀 Lift
 🌀 Shift
-
-[original]
+[EN]
 🔮🌀🎭 Quasi-Emoji-Quote Inception 🎭🌀🔮
 
 In the realm of symbols and code's embrace,
@@ -110,6 +42,7 @@ Quasi-emoji-quote, for all eternity to see.
 
 🔮🌀🎭🌌📝🔮🌀🎭🌌📝
 
+[EN2]
 
 🌌🔀✨ Exploring Quasi-Quote Morphisms ✨🔀🌌
 
@@ -158,11 +91,61 @@ Quasi-Quote's magic, in every display.
 A dance of creation, where meanings ignite,
 Morphisms and emojis, in harmonious flight. 🌌🔀✨
 
-:key:
-🔗 Splice
-📜 Quote
-🚀 Lift
-🌀 Shift
-🏛️ Reify
-🔗=Unify
+[Self-Quasi-Emoji-Quote]
+Finally we Encoded this itself in multi level encoding, this is the code written in emojis themselves, you can use the rules above to recreate this message.
+
+This has 14 levels.
+
+[Quasi-Emoji-Quote-Level-1]
+🌟🔑🌀✨🎨
+🎭🧩🔮🧬🎨🌟🔮🔑🎭
+[Quasi-Emoji-Quote-Level-2]
+🧩🔑🎨🌌📜🧩🔮🔑🎨🌌📜
+🎨🌀🎭🔀🌀🚀🌟🎭🎨🌌🌀🎭🔀
+[Quasi-Emoji-Quote-Level-3]
+🧩🔑🎨🌌📜🧩🔮🔑🎨🌌📜
+🌀🌟🎭🔀🌀🚀🌟🎭🌟🌀🎨🌟🔀
+[Quasi-Emoji-Quote-Level-4]
+🧩🔑🎨🌌📜🧩🔮🔑🎨🌌📜
+🌟🌀🎭🔀🌀🚀🌟🎭🌟🌀🎨🌟🔀
+[Quasi-Emoji-Quote-Level-5]
+🧩🔑🎨🌌📜🧩🔮🔑🎨🌌📜
+🎭🌀🎭🔀🌀🚀🌟🎭🌀🧬🌌📜🔀
+[Quasi-Emoji-Quote-Level-6]
+🌟🔀✨🌌🔀✨
+🎨🔗🔑🌀🌌🔮🌌🌌
+🌌🔮🌀🧬🔑🔀🧩🌀🌌🌟
+[Quasi-Emoji-Quote-Level-7]
+🔗🔑🌀: 🌌🌀🔗, 🧩🌌🌀🔗🔑.
+🌀🌟🔗🌟🌌🔗🌀, 🌟🔮🔑,
+🔮🌌🌀🌀🔮🌌.
+[Quasi-Emoji-Quote-Level-8]
+📜🔑🌀: 🌀🌌🌌, 🌀🚀🔮🌀🔍🌌.
+🌌🌀🔮, 🌟🌌🔗🔮,
+🌀🎨🌀, 🌌🌟🧬.
+[Quasi-Emoji-Quote-Level-9]
+🚀🔑🌀: 🌌🌌🌟, 🌀🌌🌟🔑.
+🌀🎨🔗🧬, 🌀🌌🌌,
+🌌🔑🌟, 🌟🌀🔗.
+[Quasi-Emoji-Quote-Level-10]
+🌀🔑🌀: 🌌🌀🔍, 🌌🌀🌌🌟.
+🌟🌌🔗🔑, 🌟🌀🌟,
+🔮🔑🔗, 🌌🌟🌀.
+[Quasi-Emoji-Quote-Level-11]
+🏛️🔑🌀: 🌟🧬🌌, 🌌🔑🌀🌌.
+🔮🌀🔑, 🌌🌌🔍,
+🔮🌌, 🧩🌌🔑.
+[Quasi-Emoji-Quote-Level-12]
+🔗🔑🌀: 🌌🌀🌟, 🌀🔗🌀🔑.
+🔮🌌🔍, 🌌🔮🔍,
+🌟🌌, 🧬🌀🌌.
+[Quasi-Emoji-Quote-Level-13]
+🌌🔑🌀: 🌀🌌🌌, 🌌🌀🔑🌀.
+🌀🔗🔮, 🌟🔮🌌,
+🌀🚀🌌, 🌀🔑🔍.
+[Quasi-Emoji-Quote-Level-14]
+🌀🔑🌀: 🌌🔍🌟, 🌟🌀🔑🔍.
+🌟🌌🌌, 🌌🔮🔑,
+🌀🔮🌌, 🌀🌌🌀. 🌌🔀✨
+
 END=🌌🔀✨
