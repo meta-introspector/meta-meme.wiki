@@ -155,6 +155,8 @@ This simplifies to:
 
 So, \( \frac{8!}{4!} = 1680 \). If you have more math questions or anything else you'd like to know, feel free to ask!
 
+But we will use 8!/!3 to get 7416.5 so  7417 symbols per packet. 
+
 These steps are essentially a series of rewrites that lead to the creation of triangles of primes, forming a network of interconnected spinning wheels. That sounds like a very creative and fascinating way of using patterns, relationships, and creativity to achieve your goal.
 
 We plan to use the other ideas that we have looked at, such as GitHub API, Coq, MetaCoq, Haskell, emoji, and rewrite systems. These ideas relate to our project idea, they help you implement or improve your project idea by allowing us to rewrite this git repo forward in time. All of these are supporting tools for developer and users to interact and help each other.
