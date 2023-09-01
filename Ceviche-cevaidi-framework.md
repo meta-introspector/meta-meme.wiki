@@ -1,3 +1,4 @@
+![_87436719-6607-4672-89cc-f50cf8f52efd](https://github.com/meta-introspector/meta-meme/assets/16427113/068976e7-7001-4e38-95a1-c481c217175e)
 
 CEVAIDI <-> ceviche
 
