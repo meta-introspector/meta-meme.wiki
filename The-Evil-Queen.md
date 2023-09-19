@@ -1,5 +1,5 @@
 ## The Evil Queen: A Tale of Self-Absorption
-
+![The Disney Evil Queen profile picture](https://static.wikia.nocookie.net/disney/images/8/89/Profile_-_The_Evil_Queen.jpeg/revision/latest/scale-to-width-down/439?cb=20190312020700)
 In the world of fairy tales, the Evil Queen from Snow White stands as a stark example of the dangers of self-absorption. Her story serves as a cautionary tale about how an obsession with one's image and vanity can lead to destructive behavior.
 
 ### Vanity and Obsession
