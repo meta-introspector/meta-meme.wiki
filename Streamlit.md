@@ -1,6 +1,7 @@
 # Applications
 
-* [StreamLitOrgClarifai]
+* [[StreamLitOrgClarifai]]
+
 1. [org-clarifai.streamlit.app](https://org-clarifai.streamlit.app/)
    - GitHub Repository: [GitHub Link](https://github.com/meta-introspector/https-streamlit.io-community-llm-hackathon-2023)
 
