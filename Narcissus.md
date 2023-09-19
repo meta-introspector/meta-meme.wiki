@@ -1,6 +1,6 @@
 **Narcissus**
 
-![Image](https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/Narcissus-Caravaggio_%281594-96%29.jpg/600px-Narcissus-Caravaggio_%281594-96%29.jpg)
+![Image](https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/Narcissus-Caravaggio_%281594-96%29_edited.jpg/495px-Narcissus-Caravaggio_%281594-96%29_edited.jpg)
 
 *Narcissus, the Self-Absorbed*
 
