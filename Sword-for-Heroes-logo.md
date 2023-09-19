@@ -1,0 +1,1 @@
+![](https://media.discordapp.net/attachments/1029599029258109001/1153683962296803380/Black_Knight_Symbol.png?width=705&height=441)
