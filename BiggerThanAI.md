@@ -21,8 +21,6 @@ Where innovators rise while some projects meet their ends.
 When brilliant minds gain billions, yet we see inequality,
 If you check 1, 2, my word of advice for all is tech diversity.
 
-Here's a tech-focused remix of those lines, emphasizing individual choices and actions in the context of hackathons and tech projects:
-
 Just code what you want to code, let your vision shine bright,
 If you're building apps for ego's sake, it's your choice, it's alright.
 Whether you're a coder, disruptor, code igniter, code exciter,
