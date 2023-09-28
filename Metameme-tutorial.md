@@ -2,7 +2,7 @@ Disclaimer: This is a tutorial aimed for the Introspector Project. Please use pr
 
 Introduction: 
 
-First you’ll need to access the Introspector Github Page. 
+First you’ll need to access the Metamem Github Wiki. 
 
 https://github.com/meta-introspector/meta-meme/wiki
 
