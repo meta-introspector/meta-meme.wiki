@@ -1,8 +1,8 @@
-Disclaimer: This is a tutorial aimed for the Introspector Project. Please use proper discretion when disclosing this Tutorial.
+
 
 Introduction: 
 
-First you’ll need to access the Metamem Github Wiki. 
+First you’ll need to access the Metameme Github Wiki. 
 
 https://github.com/meta-introspector/meta-meme/wiki
 
