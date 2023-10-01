@@ -1,0 +1,1 @@
+We came up with some Heroes for the Inspire app taken from the original Marvel's one
