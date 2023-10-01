@@ -1,1 +1,1 @@
-[Fix](https://github.com/meta-introspector/meta-meme/wiki/The%20Evil%20Queen)
+[Redirect](https://github.com/meta-introspector/meta-meme/wiki/The%20Evil%20Queen)
