@@ -1,1 +1,1 @@
-We came up with some Heroes for the Inspire app taken from the original Marvel's one
+We came up with some Heroes for the Inspire app taken from the original Marvel's one. https://chrisdelclea-inspirationals-main-qu63pp.streamlit.app/ we want to list the hero personas we can use in our meta memes.
