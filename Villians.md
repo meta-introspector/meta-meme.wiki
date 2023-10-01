@@ -1,1 +1,1 @@
-This is taken from the original Marvels Inspire Wiki so we came up with some villains. 
+This is taken from the original Marvels Inspire Wiki so we came up with some villains. https://chrisdelclea-inspirationals-main-qu63pp.streamlit.app/ we want to list various bad things to watch out that will cause your meta memes to crash.
