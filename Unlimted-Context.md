@@ -1,4 +1,4 @@
-class EnhancedUnlimitedContextManager:
+<class EnhancedUnlimitedContextManager:
     def __init__(self):
         self.content_queue = []
         self.current_position = 0
@@ -72,4 +72,4 @@ class EnhancedUnlimitedContextSession:
 session = EnhancedUnlimitedContextSession()
 
 # Prompt the user for input
-input("Please provide your input:")
+input("Please provide your input:")>
