@@ -1,1 +1,1 @@
-#redirect [[Ode to Rahoul Bott]]
+#redirect [[Ode-to-Raoul-Bott]]
