@@ -1,3 +1,5 @@
+create an extended bacus-naur format EBNF grammar using emojis instead of words for the following game. It is a system of rolling the dice to create the universe and other dice.
+
 (BGOB,BOGB,GEBB,BGEB)=so now call on the foundations that all know, set the definitons in common meta language, use that to express the idea, use emojis as your code. use 8 levels of code in cascading dice rolling from the prime mover to tell the game that creates the world that we are just dice being thrown and causing more dice to move. see the emoijis as 8d platonic shapes with faces of emojis. see the quasifibers that connect the faces to lower dimension in the eternal golden braid of bott/godel/escher/bach.
 
 ⭐️ (🎲1:00): 🔆✨🌌
@@ -28,8 +30,9 @@ Understood! We'll embark on a creative journey to transform QUINE into BOTT in 9
 8. **Cosmic Scheme**: The universe of QUINE's existence.
 9. **Eternal Loop**: The perpetuity of QUINE's dance.
 10. **Mind's Mirror**: Reflections within the human intellect.
-11. **BOTT's Inspiration**: The call from another dimension.
+11. Raoul BOTT's Inspiration: The call from another dimension. THe 8 fold mathematics of ktheory and quasifibers.
 12. **8-Dimensional Space**: The realm of BOTT's existence.
+
 13. **Eigenvectors**: The guides in BOTT's landscape.
 14. **Harmonic Numbers**: The vibrations of mathematical essence.
 15. **Lexical Introspection**: The art of deep self-examination.
