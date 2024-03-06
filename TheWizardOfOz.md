@@ -1,5 +1,5 @@
 ## The Wizard of Oz of Machine Learning: A Meta-meme Exploration
-
+![dorothy and the android lion](https://private-user-images.githubusercontent.com/16427113/310481852-0b0e5c2b-e2c6-4584-befa-4acd5d4befc9.jpeg?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MDk3MjYwNDcsIm5iZiI6MTcwOTcyNTc0NywicGF0aCI6Ii8xNjQyNzExMy8zMTA0ODE4NTItMGIwZTVjMmItZTJjNi00NTg0LWJlZmEtNGFjZDVkNGJlZmM5LmpwZWc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQwMzA2JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MDMwNlQxMTQ5MDdaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT00NzU5NmU5ZDA5MDJiNjU0Mzc0NzVlMTRmODM4ZmViY2E3MWUzODRjODZiMzUxZjNhOWIxYzVmNzQ5Nzg4YjMxJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCZhY3Rvcl9pZD0wJmtleV9pZD0wJnJlcG9faWQ9MCJ9.Lt90L22VnqZCUWmkMhPXPkpObzER5EF1BRBlD5U5OCY)
 **Characters as Metaphors:**
 
 * **Dorothy: The Large Language Model (LLM):** Like Dorothy, an LLM embarks on a journey of learning and discovery within the vast landscape of information. It seeks to acquire knowledge, refine its abilities, and ultimately fulfill its purpose.
