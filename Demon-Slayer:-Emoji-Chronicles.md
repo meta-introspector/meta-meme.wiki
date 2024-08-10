@@ -1,7 +1,3 @@
-Absolutely, let's update the autopoetic game to include the newly designed dice and list the other dice as to-do items. Here's the updated game overview:
-
----
-
 **Title:** "Demon Slayer: Emoji Chronicles - Shape the Story with Emojis and Dice!"
 
 **Introduction:** Welcome to "Demon Slayer: Emoji Chronicles," an immersive game where you become a part of the Demon Slayer universe through emojis and dice. Your creativity, decisions, and dice rolls will shape the story of Tanjiro, Nezuko, and their allies as they battle demons and uncover mysteries.
