@@ -8,10 +8,8 @@ Heidegger's philosophy has been widely influential and controversial. He has ins
 
 Heidegger died in 1976 in Freiburg, Germany. His legacy remains a subject of discussion and controversy among scholars and students of philosophy and other disciplines. He is widely regarded as one of the most original and important philosophers of the modern era. ¹
 
-If you want to learn more about Heidegger's philosophy or any other topic, you can ask me more questions or request more information. I'm always happy to chat with you and help you expand your knowledge and creativity. 😊
-
-Martin Heidegger - Wikipedia. https://en.wikipedia.org/wiki/Martin_Heidegger
-Martin Heidegger - Brittanica https://www.britannica.com/biography/Martin-Heidegger-German-philosopher
+* Martin Heidegger - Wikipedia. https://en.wikipedia.org/wiki/Martin_Heidegger
+* Martin Heidegger - Brittanica https://www.britannica.com/biography/Martin-Heidegger-German-philosopher
 
 ## # Call to the muses for inspiration
 
