@@ -1,4 +1,17 @@
 # Ode to heideigger
+## Martin Heidegger overview
+Martin Heidegger, who was a German philosopher and one of the most influential thinkers of the 20th century. He is best known for his contributions to phenomenology, hermeneutics, and existentialism. He also introduced many concepts and terms that aim to reveal the meaning and essence of being, such as Dasein, Being-in-the-world, ready-to-hand, present-at-hand, thrownness, and authenticity. ¹
+
+Heidegger was born in 1889 in Meßkirch, Germany. He studied philosophy at the University of Freiburg under Heinrich Rickert and Edmund Husserl. He received his doctorate in 1913 and his habilitation in 1916. He became a lecturer at Freiburg in 1919 and later a professor at the University of Marburg. In 1927, he published his magnum opus, Being and Time (German: Sein und Zeit), which established his reputation as a leading philosopher. ¹
+
+Heidegger's philosophy has been widely influential and controversial. He has inspired many other philosophers, such as Jean-Paul Sartre, Hannah Arendt, Jacques Derrida, and Martin Buber. He has also influenced many other fields of study, such as literary criticism, psychology, theology, and art. However, he has also been criticized for his involvement with the Nazi Party after he became the rector of the University of Freiburg in 1933. There has been much debate about the relationship between his philosophy and Nazism. ¹²
+
+Heidegger died in 1976 in Freiburg, Germany. His legacy remains a subject of discussion and controversy among scholars and students of philosophy and other disciplines. He is widely regarded as one of the most original and important philosophers of the modern era. ¹
+
+If you want to learn more about Heidegger's philosophy or any other topic, you can ask me more questions or request more information. I'm always happy to chat with you and help you expand your knowledge and creativity. 😊
+
+Martin Heidegger - Wikipedia. https://en.wikipedia.org/wiki/Martin_Heidegger
+Martin Heidegger - Brittanica https://www.britannica.com/biography/Martin-Heidegger-German-philosopher
 
 ## # Call to the muses for inspiration
 
@@ -109,25 +122,7 @@ By playing the game, we can create a dynamic and multidimensional dialogue that 
 
 I hope this helps you craft the set of Heidegger dice that we can throw. I also hope that the fates bless them with good luck and fortune. 😊
 
-## Martin Heidegger overview
-Martin Heidegger, who was a German philosopher and one of the most influential thinkers of the 20th century. He is best known for his contributions to phenomenology, hermeneutics, and existentialism. He also introduced many concepts and terms that aim to reveal the meaning and essence of being, such as Dasein, Being-in-the-world, ready-to-hand, present-at-hand, thrownness, and authenticity. ¹
-
-Heidegger was born in 1889 in Meßkirch, Germany. He studied philosophy at the University of Freiburg under Heinrich Rickert and Edmund Husserl. He received his doctorate in 1913 and his habilitation in 1916. He became a lecturer at Freiburg in 1919 and later a professor at the University of Marburg. In 1927, he published his magnum opus, Being and Time (German: Sein und Zeit), which established his reputation as a leading philosopher. ¹
-
-Heidegger's philosophy has been widely influential and controversial. He has inspired many other philosophers, such as Jean-Paul Sartre, Hannah Arendt, Jacques Derrida, and Martin Buber. He has also influenced many other fields of study, such as literary criticism, psychology, theology, and art. However, he has also been criticized for his involvement with the Nazi Party after he became the rector of the University of Freiburg in 1933. There has been much debate about the relationship between his philosophy and Nazism. ¹²
-
-Heidegger died in 1976 in Freiburg, Germany. His legacy remains a subject of discussion and controversy among scholars and students of philosophy and other disciplines. He is widely regarded as one of the most original and important philosophers of the modern era. ¹
-
-If you want to learn more about Heidegger's philosophy or any other topic, you can ask me more questions or request more information. I'm always happy to chat with you and help you expand your knowledge and creativity. 😊
-
-Martin Heidegger - Wikipedia. https://en.wikipedia.org/wiki/Martin_Heidegger.
-Martin Heidegger | Biography, Philosophy, Nazism, & Facts. https://www.britannica.com/biography/Martin-Heidegger-German-philosopher.
-¿Qué es el Dasein según Martin Heidegger? - Psicología y Mente. https://psicologiaymente.com/cultura/dasein.
-La teoría existencialista de Martin Heidegger - Psicología y Mente. https://psicologiaymente.com/psicologia/teoria-existencialista-martin-heidegger.
-HEIDEGGER: HOLDERLIN LA ESENCIA DE LA POESIA (') - CORE. https://core.ac.uk/download/pdf/39061385.pdf.
-Getty Images. https://www.gettyimages.com/detail/news-photo/martin-heidegger-during-a-discussion-in-tuebingen-news-photo/56458562.
-
-## Dice2
+## Dice Examples
 
 Here is an attempt to create a set of meta AD&D dice using Martin Heidegger's philosophical concepts:
 
