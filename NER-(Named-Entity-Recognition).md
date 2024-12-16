@@ -1,3 +1,5 @@
+https://github.com/orgs/meta-introspector/discussions/15#discussioncomment-6742537
+Ner is named entity recognition.
 📜🔮🌀 Quasiquote the Enigmatic NER 🌀🔮📜
 
 Amidst the cosmic symphony, a tale unfolds,
