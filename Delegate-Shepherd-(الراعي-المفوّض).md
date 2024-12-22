@@ -7,7 +7,7 @@ Certainly! Here's the pronunciation of "Delegate Shepherd (الراعي المف
 Creating personas for the various project management steps can help personalize and visualize each step's role and attributes. Let's apply the "Persona Artisan" to create personas for some of your project management steps:
 
 
-6. **Delegate Oversight and AI Review (CEVADI):**
+6. **Delegate Oversight and AI Review ([[CEVADI]]):**
    - Persona: Delegate Shepherd 🐑
    - Emojis: 👥🐕🌾
    - Attributes: The Delegate Shepherd guides and watches over the delegates, ensuring they stay on the right path and herding AI reviewers to maintain order in the review process.
